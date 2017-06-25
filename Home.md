@@ -1,1 +1,13 @@
 Welcome to the Allow2 wiki!
+
+# Device API reference
+
+For developers either hitting the web service directly, or contributing to an SDK:
+
+https://github.com/Allow2/Allow2.github.io/wiki/Allow2-Device-API-Reference
+
+# Service API reference
+
+For service developers either hitting the web service directly, or contributing to an SDK:
+
+https://github.com/Allow2/Allow2.github.io/wiki/Allow2-Service-API-Reference
