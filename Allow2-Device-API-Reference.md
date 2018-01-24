@@ -12,6 +12,8 @@ For other cases, where multiple people will use the device or service with diffe
 
 ## Pairing
 
+(Copy in from Allow2Node to start this)
+
 When a new app is downloaded, or a device is being configured to use the Allow2 platform it needs to first be "paired".
 
 example:
