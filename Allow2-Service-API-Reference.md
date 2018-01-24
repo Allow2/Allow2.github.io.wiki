@@ -1,1 +1,1 @@
-Todo
+Refer to Allow2WP for now
