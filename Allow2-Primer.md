@@ -17,6 +17,22 @@ That parent can then also “invite” their partner, grandparents, friends, tea
 
 Allow2 also understands temporary users and invited families (such as when your child’s friends come around to play video games)
 
+## Day Types (patented feature)
+
+The primary failing of other parental controls platforms is they associate configurations such as allowed time periods, quotas, bedtime and more with days of the week. This completely fails to meet one of the main needs of a family and that is to handle exceptions to the rules: Holidays/Vacations, Sick Days, Birthdays, etc.
+
+What typically happens with standard **old** approaches is the parent diligently sets up the normal days of the week and restrictions and limits on the computer, on the DVD player and other devices and services, but then the children have a summer break, so the parent has to take time to reconfigure everything for the summer break and then remember to reset everything when the children return to school. Just impossible if you are running late for work and little Johnny is sick and stays at home.
+
+Life is powered by exceptions, so the fundamental difference between all other systems and Allow2 is that Allow2 provides a patented approach to handling configurations by wrapping them up into “Day Types”.
+
+Parents set up what a normal “School Day” should look like (permissions, time limits, etc) and the “set and forget” a standard Monday as a “School Day” for certain (or all) children.
+
+Then they can simply go to the calendar and set the next 2 weeks as a School Break, or Monday Dec 25 as a Public or Government Holiday. Diwali, etc.
+
+## Open and Central
+
+
+
 ## Devices
 
 Devices are a central concept in the system. Devices represent any **family-owned “thing”** that may need quotas or time restrictions, etc.
@@ -40,4 +56,3 @@ Everything that is used by many families (anything that is typically not a “De
 * Multiplayer gaming platforms (Blizzard, Minecraft, etc).
 
 Services are treated fundamentally differently to devices and have a different connection mechanism.
-
