@@ -1,6 +1,10 @@
-Welcome to the Allow2 wiki!
+# Welcome to the Allow2 wiki!
 
 The Allow2 Parental Freedom Platform provides powerful parental control mechanisms for free to device, app and service developers and manufacturers.
+
+# [Allow2 Primer](https://github.com/Allow2/Allow2.github.io/wiki/Allow2-Primer)
+
+This section introduces you to the overall concepts and how to get started.
 
 # [Allow2 Device API Reference](https://github.com/Allow2/Allow2.github.io/wiki/Allow2-Device-API-Reference)
 
